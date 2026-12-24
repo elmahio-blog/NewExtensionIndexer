@@ -1,0 +1,16 @@
+D:\Elmah.io\NewExtensionIndexer\NewExtensionIndexer\bin\Debug\net11.0\NewExtensionIndexer.exe
+D:\Elmah.io\NewExtensionIndexer\NewExtensionIndexer\bin\Debug\net11.0\NewExtensionIndexer.deps.json
+D:\Elmah.io\NewExtensionIndexer\NewExtensionIndexer\bin\Debug\net11.0\NewExtensionIndexer.runtimeconfig.json
+D:\Elmah.io\NewExtensionIndexer\NewExtensionIndexer\bin\Debug\net11.0\NewExtensionIndexer.runtimeconfig.dev.json
+D:\Elmah.io\NewExtensionIndexer\NewExtensionIndexer\bin\Debug\net11.0\NewExtensionIndexer.dll
+D:\Elmah.io\NewExtensionIndexer\NewExtensionIndexer\bin\Debug\net11.0\NewExtensionIndexer.pdb
+D:\Elmah.io\NewExtensionIndexer\NewExtensionIndexer\obj\Debug\net11.0\NewExtensionIndexer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Elmah.io\NewExtensionIndexer\NewExtensionIndexer\obj\Debug\net11.0\NewExtensionIndexer.AssemblyInfoInputs.cache
+D:\Elmah.io\NewExtensionIndexer\NewExtensionIndexer\obj\Debug\net11.0\NewExtensionIndexer.AssemblyInfo.cs
+D:\Elmah.io\NewExtensionIndexer\NewExtensionIndexer\obj\Debug\net11.0\NewExtensionIndexer.csproj.CoreCompileInputs.cache
+D:\Elmah.io\NewExtensionIndexer\NewExtensionIndexer\obj\Debug\net11.0\NewExtensionIndexer.dll
+D:\Elmah.io\NewExtensionIndexer\NewExtensionIndexer\obj\Debug\net11.0\refint\NewExtensionIndexer.dll
+D:\Elmah.io\NewExtensionIndexer\NewExtensionIndexer\obj\Debug\net11.0\NewExtensionIndexer.pdb
+D:\Elmah.io\NewExtensionIndexer\NewExtensionIndexer\obj\Debug\net11.0\NewExtensionIndexer.genruntimeconfig.cache
+D:\Elmah.io\NewExtensionIndexer\NewExtensionIndexer\obj\Debug\net11.0\ref\NewExtensionIndexer.dll
+D:\Elmah.io\NewExtensionIndexer\NewExtensionIndexer\obj\Debug\net11.0\NewExten.5702BE8A.Up2Date
